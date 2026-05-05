@@ -1,0 +1,7 @@
+kafka-python
+#transformers
+cloudevents
+influxdb
+influxdb-client
+requests
+
