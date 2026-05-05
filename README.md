@@ -1,0 +1,2 @@
+Kafka→Influx (s390x): Transformers/PyTorch were removed because this workload only forwards JSON to InfluxDB—scores are already in the payload—so on-machine NLP is unused. That shrinks the image and avoids heavy, fragile PyTorch builds on s390x. Commented lines mark optional upstream ML code for comparison or future re-enable. The image builds and runs on Z with standard Pip deps (kafka-python, influxdb-client, …) and the same Kafka→write path as upstream.
+
